@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidad de OndaLibre</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      color: #333333;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      background-color: #fafafa;
+    }
+    .container {
+      background-color: #ffffff;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    }
+    h1 {
+      color: #111111;
+      border-bottom: 2px solid #eeeeee;
+      padding-bottom: 10px;
+      margin-top: 0;
+    }
+    h2 {
+      color: #1a1a1a;
+      margin-top: 28px;
+      margin-bottom: 12px;
+      font-size: 1.25rem;
+    }
+    p {
+      margin-bottom: 16px;
+    }
+    ul {
+      margin-bottom: 16px;
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 10px;
+    }
+    .meta {
+      background-color: #f4f6f8;
+      padding: 15px;
+      border-radius: 6px;
+      margin-bottom: 24px;
+    }
+    .meta p {
+      margin: 4px 0;
+    }
+    code {
+      background-color: #f0f0f0;
+      padding: 2px 5px;
+      border-radius: 4px;
+      font-family: monospace;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Política de Privacidad de OndaLibre</h1>
+
+    <div class="meta">
+      <p><strong>Última actualización:</strong> 28 de diciembre de 2026</p>
+      <p><strong>Identificador de la aplicación:</strong> <code>com.qpa.ondalibre</code></p>
+      <p><strong>Titular y desarrollador:</strong> Ximo</p>
+      <p><strong>Correo electrónico de contacto:</strong> <a href="mailto:xgares3@gmail.com">xgares3@gmail.com</a></p>
+    </div>
+
+    <h2>1. Información general y compromiso de privacidad</h2>
+    <p>OndaLibre es una aplicación de reproducción de radio online y FM diseñada bajo un principio estricto de privacidad local (<em>Privacy by Design</em>). El desarrollador (Ximo) no recopila, almacena, transmite ni vende ningún dato personal, historial de escucha o preferencia de uso en servidores externos.</p>
+    <p>Toda la configuración y las listas gestionadas por la aplicación permanecen exclusivamente en tu dispositivo Android.</p>
+
+    <h2>2. Datos tratados y funcionamiento local</h2>
+    <p>OndaLibre no requiere crear cuentas de usuario ni iniciar sesión en plataformas externas. Los únicos datos que la aplicación procesa localmente en tu dispositivo son:</p>
+    <ul>
+      <li><strong>Emisoras favoritas y personalizadas:</strong> Listado de radios guardadas, orden personalizado, enlaces añadidos manualmente y filtros de búsqueda.</li>
+      <li><strong>Preferencias de audio y visualización:</strong> Configuración del ecualizador gráfico, tema visual y ajustes del reproductor.</li>
+      <li><strong>Copia de seguridad local:</strong> Si utilizas la función de copia de seguridad automática o manual, el archivo de respaldo JSON se almacena en una carpeta dedicada dentro de <code>/Documents/OndaLibre/</code> en tu propio dispositivo para que puedas restaurar tus emisoras y ajustes tras reinstalar la aplicación.</li>
+    </ul>
+
+    <h2>3. Conexión a internet y servicios de terceros</h2>
+    <p>Para ofrecer su función principal de radio en directo, OndaLibre necesita conectarse a internet únicamente para interactuar con los siguientes servicios:</p>
+    <ul>
+      <li><strong>Catálogo público de emisoras (Radio Browser API):</strong> Utilizado para buscar y descubrir emisoras de radio públicas y sus metadatos técnicos.</li>
+      <li><strong>Servidores de streaming de cada emisora:</strong> Al reproducir una estación de radio, tu dispositivo se conecta directamente al servidor de origen de dicha emisora para recibir el flujo de audio (MP3, AAC o HLS). Como ocurre en cualquier conexión a internet, dichos servidores externos pueden recibir tu dirección IP técnica necesaria para enviar la transmisión conforme a sus propias políticas de privacidad.</li>
+    </ul>
+
+    <h2>4. Permisos solicitados por la aplicación</h2>
+    <p>Para desempeñar sus funciones principales como reproductor multimedia en segundo plano, OndaLibre puede solicitar los siguientes permisos de Android:</p>
+    <ul>
+      <li><strong>Acceso a Internet y estado de red (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Imprescindibles para consultar el catálogo de emisoras, reproducir flujos de audio en directo y reconectar automáticamente ante cortes de red.</li>
+      <li><strong>Servicio en primer plano y bloqueo de activación (<code>FOREGROUND_SERVICE</code>, <code>WAKE_LOCK</code>):</strong> Permite mantener la reproducción continua de audio con la pantalla apagada o mientras utilizas otras aplicaciones, mostrando los controles multimedia en la barra de notificaciones.</li>
+      <li><strong>Almacenamiento / documentos (si aplica):</strong> Utilizado únicamente para guardar o restaurar tu copia de seguridad local en <code>/Documents/OndaLibre/</code>.</li>
+    </ul>
+
+    <h2>5. Servicios de terceros, publicidad y analíticas</h2>
+    <ul>
+      <li><strong>Sin publicidad:</strong> OndaLibre no muestra anuncios ni integra redes publicitarias.</li>
+      <li><strong>Sin rastreadores ni analíticas:</strong> La aplicación no utiliza SDKs de seguimiento, telemetría ni perfiles de comportamiento.</li>
+      <li><strong>Escudo Anti-Anuncios y privacidad en el streaming:</strong> La aplicación integra mecanismos locales para bloquear dominios publicitarios conocidos durante la reproducción y evitar rastreos innecesarios en el flujo de audio.</li>
+      <li><strong>Sin cesión de datos a terceros:</strong> El desarrollador no comparte datos con empresas, anunciantes ni intermediarios.</li>
+    </ul>
+
+    <h2>6. Seguridad de la información</h2>
+    <p>OndaLibre evita el envío de datos personales a servidores propios y se apoya en el aislamiento de sandboxing y los mecanismos de seguridad nativos de Android para proteger tus emisoras favoritas, configuraciones y copias de seguridad locales.</p>
+
+    <h2>7. Derechos del usuario (RGPD) y control total</h2>
+    <p>Dado que todas tus emisoras favoritas, configuraciones y copias de seguridad residen exclusivamente bajo tu control físico en tu dispositivo:</p>
+    <ul>
+      <li>Puedes modificar o eliminar tus emisoras favoritas, enlaces personalizados y ajustes en cualquier momento desde la aplicación.</li>
+      <li>Puedes eliminar la copia de seguridad local borrando la carpeta <code>/Documents/OndaLibre/</code> desde cualquier explorador de archivos.</li>
+      <li>Al desinstalar OndaLibre, se eliminan automáticamente todos los datos internos privados asociados a la aplicación.</li>
+    </ul>
+
+    <h2>8. Privacidad de menores</h2>
+    <p>OndaLibre es una herramienta de utilidad general que no recopila información personal de ningún usuario, incluidos menores de 13 o 16 años.</p>
+
+    <h2>9. Cambios en esta Política de Privacidad</h2>
+    <p>Esta Política de Privacidad puede actualizarse ocasionalmente para reflejar mejoras técnicas o nuevas funcionalidades de la aplicación. Cualquier modificación se publicará en esta misma página con su fecha de actualización correspondiente.</p>
+
+    <h2>10. Contacto</h2>
+    <p>Si tienes cualquier duda, consulta o sugerencia sobre esta Política de Privacidad o sobre el funcionamiento de OndaLibre, puedes contactar directamente con el desarrollador en:</p>
+    <ul>
+      <li><strong>Responsable:</strong> Ximo</li>
+      <li><strong>Correo electrónico:</strong> <a href="mailto:xgares3@gmail.com">xgares3@gmail.com</a></li>
+    </ul>
+  </div>
+</body>
+</html>
